@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all articles</title>
+</head>
+<body>
+    <h1>all Articles</h1>
+    <% articles.forEach(article =>  { %>
+        <h2><%= article.title %></h2>
+        <p><%= article.body %></p>
+        <p>Likes: <%= article.numberOfLikes %></p>
+        <hr>    
+        
+   <% });%>
+    
+</body>
+</html>
